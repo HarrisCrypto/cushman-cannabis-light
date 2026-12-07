@@ -180,7 +180,7 @@ tailwind.config = { theme: { extend: {
         <span class="whitespace-nowrap text-[.6rem] tracking-[.2em] sm:text-[.65rem] sm:tracking-[.4em] font-bold" style="color:#8a6420">CUSHING, OKLAHOMA · MEDICAL CANNABIS</span>
       </div>
       <h1 class="font-display font-bold leading-[1.05]" style="font-size:clamp(2.5rem,6vw,4.2rem)">Rooted in Oklahoma.<br><span style="color:#2e5233">Raised for relief.</span></h1>
-      <p class="mt-5 text-[1.05rem] leading-relaxed max-w-xl font-light" style="color:#46543f">A hometown dispensary with a real shelf — 86+ products, honest prices with tax already in, and budtenders who know your name. Browse the full menu before you ever leave the house.</p>
+      <p class="mt-5 text-[1.05rem] leading-relaxed max-w-xl font-light" style="color:#46543f">A hometown dispensary with a real shelf — 95+ products, honest prices with tax already in, and budtenders who know your name. Browse the full menu before you ever leave the house.</p>
       <div class="mt-7 flex flex-wrap gap-3">
         <a href="#menu" class="btn-forest rounded-full px-7 py-3.5 text-sm tracking-wide">Browse the Menu</a>
         <a href="#visit" class="btn-ghost rounded-full px-7 py-3.5 text-sm tracking-wide font-semibold">Plan Your Visit</a>
@@ -214,7 +214,7 @@ tailwind.config = { theme: { extend: {
       <p class="text-[.65rem] tracking-[.4em] font-bold" style="color:#8a6420">THE MENU</p>
       <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Shop by shelf</h2>
     </div>
-    <p class="hidden sm:block text-sm font-semibold" style="color:#5a6b52">86+ products · updated weekly</p>
+    <p class="hidden sm:block text-sm font-semibold" style="color:#5a6b52">95+ products · updated weekly</p>
   </div>
   <div class="h-px my-6" style="background:linear-gradient(90deg,transparent,#b3862c,transparent)"></div>
   <div id="tiles" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
@@ -311,7 +311,7 @@ tailwind.config = { theme: { extend: {
         <p class="text-[.72rem] tracking-[.16em] mt-2 leading-relaxed" style="color:#5a6b52">OFF YOUR FIRST ORDER, EVERY NEW PATIENT</p>
       </div>
       <div class="rounded-3xl p-6" style="background:#fffdf4;border:1px solid #ded2b4;box-shadow:0 14px 30px -22px rgba(32,48,30,.35)">
-        <div class="font-display text-3xl font-semibold" style="color:#2e5233">86+</div>
+        <div class="font-display text-3xl font-semibold" style="color:#2e5233">95+</div>
         <p class="text-[.72rem] tracking-[.16em] mt-2 leading-relaxed" style="color:#5a6b52">PRODUCTS ON THE LIVE MENU TODAY</p>
       </div>
       <div class="rounded-3xl p-6" style="background:#fffdf4;border:1px solid #ded2b4;box-shadow:0 14px 30px -22px rgba(32,48,30,.35)">
@@ -541,6 +541,7 @@ const D_OILCO = "Oil & Co make oil based products like Cartridges, Disposables a
 const D_PANDA_LR = "We believe that a live resin vape shouldn't just mimic the experience of dabbing, it should replicate it. This is why our live resin products are crafted from 100% resin. No mystery compounds, added terpenes, or distillate, just straight resin crafted from indoor flower and made vape ready with a little heat. This minimalistic approach allows each strain to showcase it's unique characteristics creating a true portable dabbing experience.";
 const D_ROVE = "DIAMONDS INSIDE Our live resin diamonds, extracted from fresh frozen flowers, use a gradual separation process creating large faceted diamond-like crystals. The 99%+ potency diamond crystals are then liquefied, producing the highest potency vaporizers on the market.";
 const D_FF = "Frozen Farms extracts frozen flower at extremely low temperatures to make terpene rich live resin oil. We then add an additional live resin blend to create a powerful punch of terps and THC for our custom 510 cartridges";
+const D_FF_DISP = "Frozen Farms extracts frozen flower at extremely low temperatures to make terpene rich live resin oil. We then add an additional live resin blend to create a powerful punch of terps and THC for our flagship 2 gram custom disposable.";
 const D_JEFE_POUCH = "JEFE Nano Distillate Pouches";
 /* fields: n name · b brand · c category · p price · w was-price · s size · t thc · d description · i image (null = house placeholder) · u weedmaps slug */
 const PRODUCTS = [
@@ -550,6 +551,12 @@ const PRODUCTS = [
 {n:"Onion Burger (I)",b:"Lost Brothers",c:"flower",p:25,s:"3.5g",t:"",d:"LBC is proud to offer this in house hunted genetic that we are calling Onion Burger, which features pheno #12 of the Triple Donnie Burger X Sundae Driver. This pheno leans towards the Triple Burger side of the cross with a strong garlic nose.",i:IMG+"products/000/934/296/avatar/1761751144-download.png",u:"lost-brothers-onion-burger-flower-3-5g"},
 {n:"Notorious THC (I)",b:"F5 Farms",c:"flower",p:20,s:"3.5g",t:"",d:D_F5+" Genetics: Ghost of Von Humboldt OG x Caramel Cream x Humboldt Frost",i:IMG+"products/001/015/968/avatar/1775760499-1774991871-1774556691-download.jpeg",u:"f5-farms-notorious-thc-i-big-buds-3-5g"},
 {n:"Tropicana Runtz",b:"Lost Brothers",c:"flower",p:25,s:"3.5g",t:"",d:"Tropicana Runtz is a cross between Tropicana Cherries and Runtz. The strain has dense, frosty, visually splendid purple hues and a coating of sugar-like trichomes. It has a THC content of up to 30% and a CBD content of up to 0.5%. Tropicana Runtz is good for appetite stimulation and nausea control. It is best smoked in the evening or at night.",i:IMG+"products/000/934/306/avatar/1761751144-download.png",u:"lost-brothers-tropicana-runtz-flower-3-5g"},
+{n:"Jealousy (I)",b:"Lost Brothers",c:"flower",p:25,s:"3.5g",t:"28% THC",d:"Strain info on the page: Seed Junky Genetics created Jealousy as a combination of Cookies' Gelato 41 and Sherb Bx1. The strain emerged in the late 2010s and has gained popularity since then. Jealousy is an Indica-dominant hybrid known for its effects. It's also reported to produce a balanced body high that can boost mood and inspire creativity. Jealousy has been described as having a sweet flavor profile, with notes of creamy citrus and sweet earthiness, and an aroma of sweet grape, berries, and purple-tinted flowers. Jealousy is a potent strain, with average THC levels around 25% and moderate CBG levels around 0.5%.",i:IMG+"products/000/934/337/avatar/1761751146-download.png",u:"lost-brothers-jealousy-flower-3-5g"},
+{n:"Booty Clapper (S)",b:"F5 Farms",c:"flower",p:20,s:"3.5g",t:"",d:D_F5+" Genetics: Sunset Mac x Big Buns",i:IMG+"products/001/015/918/avatar/1775760498-1774991873-1774556692-download.jpeg",u:"f5-farms-booty-clapper-s-big-buds-3-5g"},
+{n:"Frozen Purple Gas (I)",b:"F5 Farms",c:"flower",p:20,s:"3.5g",t:"",d:D_F5+" Genetics: Grape Gas x Banana Butter Cup",i:IMG+"products/001/015/991/avatar/1775760498-1774991872-1774556690-download.jpeg",u:"f5-farms-frozen-purple-gas-i-big-buds-3-5g"},
+{n:"Peanut Butter Poop (I)",b:"F5 Farms",c:"flower",p:20,s:"3.5g",t:"",d:D_F5+" Genetics: Peanut Butter Breath x Unicorn Poop",i:IMG+"products/001/015/987/avatar/1775760498-1774991874-1774556691-download.jpeg",u:"f5-farms-peanut-butter-poop-i-big-buds-3-5g"},
+{n:"Tig Ol' Bitties (H)",b:"F5 Farms",c:"flower",p:100,s:"28g",t:"",d:D_F5+" Genetics: Cheetah Piss x Jealousy",i:IMG+"products/001/015/954/avatar/1775760500-1774991874-1774022053-download.png",u:"f5-farms-tig-ol-bitties-h-smalls-28g"},
+{n:"Wild Berry Fumes (H)",b:"F5 Farms",c:"flower",p:100,s:"28g",t:"",d:D_F5+" Genetics: Brisker OG x Wildberry Cake",i:IMG+"products/001/015/990/avatar/1775760503-1774991875-1774022060-download.png",u:"f5-farms-wild-berry-fumes-h-smalls-28g"},
 /* ——— PRE-ROLLS ——— */
 {n:"Pre-Roll Ounce Bag (28) 1g Pre-Rolls",b:"Cushman Cannabis and Company",c:"prerolls",p:30,s:"28 × 1g",t:"25% THC",d:"Over 50 Strains to choose from!",i:"img-preroll-ounce-bag.jpg",u:"28-1g-pre-rolls-all-one-strain"},
 {n:"Boof Berry | Joints | 1g | 28pk",b:"Conte",c:"prerolls",p:30,s:"28 × 1g",t:"",d:"Conte Joints pre-roll, 1g x 28 count. Flavors: Berry.",i:IMG+"products/002/338/371/avatar/1778174120-1774317127-1690484367-conte_logo-blk.png",u:"boof-berry-joints-1g-28pk"},
@@ -603,9 +610,12 @@ const PRODUCTS = [
 {n:"Strawberry Cough | Melted Diamond Live Resin Vaporizer | 1.0g (Reload)",b:"ROVE",c:"vapes",p:35,s:"1.0g",t:"99% THC",d:D_ROVE+" STRAWBERRY COUGH This sweet berry blast delivers an energizing head high that's perfect for crushing your to-do list or getting those creative juices flowing.",i:IMG+"products/000/681/236/avatar/1749595455-strawberry_cough_-_live_resin_diamonds__reload__rg_transparency_v2.png",u:"strawberry-cough-melted-diamond-live-resin-vaporizer-1-0g-reload-238d95a5-7867-485c-a1d3-83e42164f690"},
 {n:"1g Blue Widow Cartridge - Oil & Co",b:"Oil & Co",c:"vapes",p:10,s:"1g",t:"",d:D_OILCO+" Blue Widow is a cross between Blueberry and White Widow that provides consumers with both uplifting and calming effects. This flower will have a strong, sweet aroma that may also include sour citrus or pine. The buds can be colorful, with tints of blue and purple, and should have a coat of long orange hairs. In higher doses, the blissful relaxation this strain provides may lead to drowsiness and help you get to sleep.",i:IMG+"products/000/643/629/avatar/1729470625-oil_co_indica_2.jpg",u:"1g-blue-widow-cartridge-oil-co"},
 {n:"1g Galactic Gas Cartridge - Oil & Co",b:"Oil & Co",c:"vapes",p:10,s:"1g",t:"",d:D_OILCO,i:IMG+"products/000/643/640/avatar/1729471512-oil_co_indica_2.jpg",u:"1g-galactic-gas-cartridge-oil-co"},
-{n:"2g Grape Soda Disposable - Oil & Co (Indica)",b:"Oil & Co",c:"vapes",p:25,s:"2g",t:"87% THC",d:"Our new 2 Gram Disposable is now available state wide! "+D_OILCO,i:IMG+"products/001/016/135/avatar/1774029341-oil___co_2g_black_background.png",u:"2g-grape-soda-disposable-oil-co-indica"},
 {n:"2g Papaya Punch Disposable - Oil & Co (Indica)",b:"Oil & Co",c:"vapes",p:25,s:"2g",t:"87% THC",d:"Our new 2 Gram Disposable is now available state wide! "+D_OILCO,i:IMG+"products/001/016/134/avatar/1774029346-oil___co_2g_black_background.png",u:"2g-papaya-punch-disposable-oil-co-indica"},
 {n:"2g Pie Hole Disposable - Oil & Co (Indica)",b:"Oil & Co",c:"vapes",p:25,s:"2g",t:"87% THC",d:"Our new 2 Gram Disposable is now available state wide! "+D_OILCO,i:IMG+"products/001/016/144/avatar/1774029224-oil___co_2g_black_background.png",u:"2g-pie-hole-disposable-oil-co-indica"},
+{n:"Frozen Farms 2G - Smarties Punch - Live Resin Disposable (SATIVA)",b:"Frozen Farms",c:"vapes",p:38,s:"2g",t:"77% THC",d:D_FF_DISP+" SMARTIES PUNCH Kush4Breakfast's award-winning creation took third place at the 2018 High Times Cannabis Cup in Amsterdam for good reason. That strong candy aroma hits with cherry and citrus notes, while consumers describe a euphoric lift that settles into creative focus with a gentle tingly relaxation.",i:IMG+"products/000/694/205/avatar/1789593971-smarties_punch_frozen.jpeg",u:"frozen-farms-2g-smarties-punch-live-resin-disposable-sativa"},
+{n:"Frozen Farms 2G - Atomic Pop - Live Resin Disposable (INDICA)",b:"Frozen Farms",c:"vapes",p:38,s:"2g",t:"81.4% THC",d:D_FF_DISP+" Atomic combines Chemdog, Emerald Triangle Kush, and THC Bomb for fuel, citrus, and a menthol-berry edge. Its upbeat opening can settle into heavy relaxation, with breeder-listed THC of 22\u201326% and flowering around 8\u20139 weeks.",i:IMG+"products/000/694/209/avatar/1789593932-atomic_pop_frozen.jpeg",u:"frozen-farms-2g-atomic-pop-live-resin-disposable-indica"},
+{n:"Frozen Farms 2G - GG4 - Live Resin Disposable (INDICA)",b:"Frozen Farms",c:"vapes",p:38,s:"2g",t:"84% THC",d:D_FF_DISP+" GG4 packs earthy pine, sour diesel, and chemical funk beneath a heavy coat of sticky resin. Its reported high combines strong euphoria with deep body relaxation that can settle into couch-lock. Also known as Original Glue.",i:IMG+"products/000/890/216/avatar/1789593963-gg4_frozen.jpeg",u:"frozen-farms-2g-gg4-live-resin-disposable-indica"},
+{n:"Frozen Farms 2G - Strawberry Jelly - Live Resin Disposable (HYBRID)",b:"Frozen Farms",c:"vapes",p:38,s:"2g",t:"77% THC",d:D_FF_DISP+" STRAWBERRY JELLY Two different breeders created strains with this name, but both nail the strawberry essence with sugary sweetness and citrus pine undertones. Users report an interesting balance where energy and focus blend with relaxation, making conversations flow while keeping minds sharp and bodies settled.",i:IMG+"products/000/694/207/avatar/1789593986-strawberry_jelly_frozen.jpeg",u:"frozen-farms-2g-strawberry-jelly-live-resin-disposable-hybrid"},
 /* ——— CONCENTRATES ——— */
 {n:"Cured Resin Baller Jar - 7g",b:"",c:"concentrates",p:35,s:"7g",t:"",d:"10 strains to choose from!",i:null,u:"cured-resin-baller-jar-7g-710-day-sale"},
 {n:"2g Cured Resin Concentrate",b:"",c:"concentrates",p:15,s:"2g",t:"",d:"",i:null,u:"2g-cured-resin-concentrate"},
@@ -1050,7 +1060,7 @@ renderFilters(); renderTiles(); render();
   }
   document.addEventListener("click", e => { if (e.target.closest && e.target.closest(".card,[data-seemore]")) setTimeout(() => considerNudge(0), 4000); });
   addEventListener("appinstalled", () => { hideNudge(); collapseBar(); });
-  const APP_VERSION = "20261130-1020";
+  const APP_VERSION = "20261207-1016";
   async function checkFresh(){
     try {
       if (navigator.serviceWorker) { const reg = await navigator.serviceWorker.getRegistration(); if (reg) reg.update().catch(() => {}); }
